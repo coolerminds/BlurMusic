@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		728979532E6D1CFB00A2AC55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7289793A2E6D1CFA00A2AC55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 728979412E6D1CFA00A2AC55;
+			remoteInfo = BlurMusic;
+		};
+		7289795D2E6D1CFB00A2AC55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7289793A2E6D1CFA00A2AC55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 728979412E6D1CFA00A2AC55;
+			remoteInfo = BlurMusic;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		728979422E6D1CFA00A2AC55 /* BlurMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlurMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		728979522E6D1CFB00A2AC55 /* BlurMusicTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlurMusicTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7289795C2E6D1CFB00A2AC55 /* BlurMusicUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlurMusicUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		728979442E6D1CFA00A2AC55 /* BlurMusic */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BlurMusic;
+			sourceTree = "<group>";
+		};
+		728979552E6D1CFB00A2AC55 /* BlurMusicTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BlurMusicTests;
+			sourceTree = "<group>";
+		};
+		7289795F2E6D1CFB00A2AC55 /* BlurMusicUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BlurMusicUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7289793F2E6D1CFA00A2AC55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7289794F2E6D1CFB00A2AC55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		728979592E6D1CFB00A2AC55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		728979392E6D1CFA00A2AC55 = {
+			isa = PBXGroup;
+			children = (
+				728979442E6D1CFA00A2AC55 /* BlurMusic */,
+				728979552E6D1CFB00A2AC55 /* BlurMusicTests */,
+				7289795F2E6D1CFB00A2AC55 /* BlurMusicUITests */,
+				728979432E6D1CFA00A2AC55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		728979432E6D1CFA00A2AC55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				728979422E6D1CFA00A2AC55 /* BlurMusic.app */,
+				728979522E6D1CFB00A2AC55 /* BlurMusicTests.xctest */,
+				7289795C2E6D1CFB00A2AC55 /* BlurMusicUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		728979412E6D1CFA00A2AC55 /* BlurMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 728979662E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusic" */;
+			buildPhases = (
+				7289793E2E6D1CFA00A2AC55 /* Sources */,
+				7289793F2E6D1CFA00A2AC55 /* Frameworks */,
+				728979402E6D1CFA00A2AC55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				728979442E6D1CFA00A2AC55 /* BlurMusic */,
+			);
+			name = BlurMusic;
+			packageProductDependencies = (
+			);
+			productName = BlurMusic;
+			productReference = 728979422E6D1CFA00A2AC55 /* BlurMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		728979512E6D1CFB00A2AC55 /* BlurMusicTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 728979692E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusicTests" */;
+			buildPhases = (
+				7289794E2E6D1CFB00A2AC55 /* Sources */,
+				7289794F2E6D1CFB00A2AC55 /* Frameworks */,
+				728979502E6D1CFB00A2AC55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				728979542E6D1CFB00A2AC55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				728979552E6D1CFB00A2AC55 /* BlurMusicTests */,
+			);
+			name = BlurMusicTests;
+			packageProductDependencies = (
+			);
+			productName = BlurMusicTests;
+			productReference = 728979522E6D1CFB00A2AC55 /* BlurMusicTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7289795B2E6D1CFB00A2AC55 /* BlurMusicUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7289796C2E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusicUITests" */;
+			buildPhases = (
+				728979582E6D1CFB00A2AC55 /* Sources */,
+				728979592E6D1CFB00A2AC55 /* Frameworks */,
+				7289795A2E6D1CFB00A2AC55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7289795E2E6D1CFB00A2AC55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7289795F2E6D1CFB00A2AC55 /* BlurMusicUITests */,
+			);
+			name = BlurMusicUITests;
+			packageProductDependencies = (
+			);
+			productName = BlurMusicUITests;
+			productReference = 7289795C2E6D1CFB00A2AC55 /* BlurMusicUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7289793A2E6D1CFA00A2AC55 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					728979412E6D1CFA00A2AC55 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					728979512E6D1CFB00A2AC55 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 728979412E6D1CFA00A2AC55;
+					};
+					7289795B2E6D1CFB00A2AC55 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 728979412E6D1CFA00A2AC55;
+					};
+				};
+			};
+			buildConfigurationList = 7289793D2E6D1CFA00A2AC55 /* Build configuration list for PBXProject "BlurMusic" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 728979392E6D1CFA00A2AC55;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 728979432E6D1CFA00A2AC55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				728979412E6D1CFA00A2AC55 /* BlurMusic */,
+				728979512E6D1CFB00A2AC55 /* BlurMusicTests */,
+				7289795B2E6D1CFB00A2AC55 /* BlurMusicUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		728979402E6D1CFA00A2AC55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		728979502E6D1CFB00A2AC55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7289795A2E6D1CFB00A2AC55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7289793E2E6D1CFA00A2AC55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7289794E2E6D1CFB00A2AC55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		728979582E6D1CFB00A2AC55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		728979542E6D1CFB00A2AC55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 728979412E6D1CFA00A2AC55 /* BlurMusic */;
+			targetProxy = 728979532E6D1CFB00A2AC55 /* PBXContainerItemProxy */;
+		};
+		7289795E2E6D1CFB00A2AC55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 728979412E6D1CFA00A2AC55 /* BlurMusic */;
+			targetProxy = 7289795D2E6D1CFB00A2AC55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		728979642E6D1CFB00A2AC55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 18.1;
+			};
+			name = Debug;
+		};
+		728979652E6D1CFB00A2AC55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 18.1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		728979672E6D1CFB00A2AC55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BlurMusic/Preview Content\"";
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		728979682E6D1CFB00A2AC55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BlurMusic/Preview Content\"";
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		7289796A2E6D1CFB00A2AC55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusicTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlurMusic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BlurMusic";
+				TVOS_DEPLOYMENT_TARGET = 18.1;
+			};
+			name = Debug;
+		};
+		7289796B2E6D1CFB00A2AC55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusicTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlurMusic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BlurMusic";
+				TVOS_DEPLOYMENT_TARGET = 18.1;
+			};
+			name = Release;
+		};
+		7289796D2E6D1CFB00A2AC55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusicUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = BlurMusic;
+			};
+			name = Debug;
+		};
+		7289796E2E6D1CFB00A2AC55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 27X6C7Q68U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blurmedia.BlurMusicUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = BlurMusic;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7289793D2E6D1CFA00A2AC55 /* Build configuration list for PBXProject "BlurMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				728979642E6D1CFB00A2AC55 /* Debug */,
+				728979652E6D1CFB00A2AC55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		728979662E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				728979672E6D1CFB00A2AC55 /* Debug */,
+				728979682E6D1CFB00A2AC55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		728979692E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusicTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7289796A2E6D1CFB00A2AC55 /* Debug */,
+				7289796B2E6D1CFB00A2AC55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7289796C2E6D1CFB00A2AC55 /* Build configuration list for PBXNativeTarget "BlurMusicUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7289796D2E6D1CFB00A2AC55 /* Debug */,
+				7289796E2E6D1CFB00A2AC55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7289793A2E6D1CFA00A2AC55 /* Project object */;
+}
