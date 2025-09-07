@@ -1,0 +1,22 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+
+# Build products
+build/
+DerivedData/
+
+# User settings
+*.xcuserstate
+*.xcuserdatad/
+
+# Environment variables (IMPORTANT - don't commit your API keys)
+.env
+*.plist
+
+# Swift Package Manager
+.swiftpm/
